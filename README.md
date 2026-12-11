@@ -64,3 +64,6 @@ Shopper_Spectrum/
 ├── requirements.txt            # Python dependencies
 ├── .gitignore                  # Excludes venv, cache, and raw CSV dataset
 └── README.md                   # Project documentation
+
+## 🎥 App Demo
+[Watch Streamlit App Demo Video](https://drive.google.com/file/d/1avQy76NxQ2PfNUgXU4jfZGrv4mw7oO2i/view?usp=sharing)
